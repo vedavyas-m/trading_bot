@@ -1,0 +1,5 @@
+requests
+pandas
+py_vollib
+scipy
+colorama

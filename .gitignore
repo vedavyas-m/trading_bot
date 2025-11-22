@@ -1,0 +1,28 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+
+# --- Distribution / Packaging ---
+build/
+dist/
+*.egg-info/
+
+# --- IDE Settings (VS Code / PyCharm) ---
+.vscode/
+.idea/
+
+# --- Project Specific (Your Trading Bot) ---
+# Ignore your local trade logs so they don't clutter your repo
+trading_bot/data/*.txt
+trading_bot/data/holidays.json
+
+# --- Security (CRITICAL) ---
+# Never commit files containing real API keys
+config.py
+.env
